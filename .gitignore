@@ -1,0 +1,19 @@
+# База данных (SQLite)
+*.db
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Настройки IDE (VS Code, PyCharm)
+.vscode/
+.idea/
+
+# Системные файлы
+.DS_Store
+Thumbs.db

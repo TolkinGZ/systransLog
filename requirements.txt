@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+streamlit
+requests
+pandas
+numpy
+streamlit-folium
+folium
